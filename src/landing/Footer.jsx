@@ -26,9 +26,9 @@ export default function Footer({ children }) {
               P.IVA <span className="font-orari">{a.partitaIva}</span>
             </span>{" "}
             ·{" "}
-            <span className="whitespace-nowrap">
+            {/* <span className="whitespace-nowrap">
               C.F. <span className="font-orari">{a.codiceFiscale}</span>
-            </span>
+            </span> */}
           </p>
           <p>Sede legale: {a.sedeLegale}</p>
           <p>

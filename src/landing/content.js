@@ -57,12 +57,12 @@ export const FUORI_MENU = {
 
 // Dati legali del footer. FAC-SIMILE tranne la partita IVA: vanno sostituiti prima di andare online.
 export const AZIENDA = {
-  titolare: "Nome Cognome",
+  titolare: "Annagiulia Vergari",
   forma: "Ditta Individuale",
   indirizzo: "Piazza Silvio Trentin 3 · 31100 Treviso (TV) · Italia",
   partitaIva: "05655930260",
-  codiceFiscale: "XXXXXX00X00X000X",
+  codiceFiscale: "",
   sedeLegale: "Via Esempio, 1 - Treviso (TV) - 31100",
-  email: "nome@esempio.it",
+  email: "artecaffe.tv@gmail.com",
   motto: "Forte il caffè, leggera la giornata.",
 };
