@@ -1,0 +1,165 @@
+import '@fontsource-variable/unbounded';
+import '@fontsource-variable/dm-sans';
+import '@fontsource/dm-mono/400.css';
+import '@fontsource/dm-mono/500.css';
+import { FOTO, FUORI_MENU, GIORNATA, LOCALE, MOSTRA } from './content.js';
+import Scena from './Scena.jsx';
+import { Foglie, Icona, Marchio, Peperoncino, Timbro } from './Segni.jsx';
+
+const INSTAGRAM = `https://www.instagram.com/${LOCALE.instagram}/`;
+const bordo = 'mx-auto w-full max-w-[88rem] px-5 md:px-10';
+const link = 'inline-flex min-h-11 items-center underline decoration-1 underline-offset-[5px] hover:decoration-2';
+const titolo = 'font-insegna text-[clamp(1.55rem,2.9vw,2.5rem)] leading-[1.18] font-extrabold tracking-[-0.02em] text-balance';
+
+function Apertura() {
+  const riquadro = 'block aspect-square w-full rounded-lg object-cover sm:aspect-[16/10] lg:aspect-auto lg:h-[min(62svh,40rem)]';
+  return (
+    <header className={bordo}>
+      <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-2 pt-5 pb-5 md:pt-7 md:pb-7">
+        <div className="flex items-center gap-[clamp(0.7rem,1.6vw,1.5rem)]">
+          <Marchio className="size-[clamp(3.75rem,8.5vw,7.5rem)] shrink-0" />
+          <h1 className="font-insegna text-[clamp(2.1rem,5.6vw,5rem)] leading-none font-black tracking-[-0.015em]">artecaffè</h1>
+        </div>
+        <nav aria-label="Sezioni" className="flex gap-6 text-lg font-medium md:gap-8">
+          <a className={link} href="#bar">
+            Il bar
+          </a>
+          <a className={link} href="#mostre">
+            Le mostre
+          </a>
+          <a className={link} href="#dove">
+            Dove siamo
+          </a>
+        </nav>
+      </div>
+      {FOTO ? <img className={riquadro} src={FOTO.src} alt={FOTO.alt} /> : <Scena className={riquadro} />}
+      <div className="grid gap-x-16 gap-y-5 pt-10 md:grid-cols-[1.2fr_1fr] md:pt-14">
+        <p className={titolo}>Forte il caffè, leggera la giornata.</p>
+        <p className="max-w-[46ch] text-lg leading-relaxed text-pretty md:pt-1">
+          Prima ci chiamavamo Caffè d&rsquo;arte. Il nome è nuovo, la piazza è la stessa: si entra per un caffè e si resta a guardare i quadri.
+        </p>
+      </div>
+    </header>
+  );
+}
+
+function Bar() {
+  return (
+    <section id="bar" className={`${bordo} grid gap-x-16 gap-y-8 py-20 md:py-28 lg:grid-cols-[1fr_1.7fr] lg:grid-rows-[auto_1fr]`}>
+      <h2 className={titolo}>La giornata al bar</h2>
+      <ul className="border-t border-kraft lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        {GIORNATA.map((f) => (
+          <li
+            key={f.nome}
+            className="grid grid-cols-[auto_1fr_auto] items-center gap-x-5 gap-y-1 border-b border-kraft py-4 text-lg xl:grid-cols-[auto_12rem_1fr_auto]"
+          >
+            <Icona nome={f.icona} className="row-span-2 size-11 xl:row-span-1" />
+            <h3 className="font-insegna text-xl font-bold tracking-[-0.01em]">{f.nome}</h3>
+            <p className="col-span-2 col-start-2 row-start-2 xl:col-span-1 xl:col-start-3 xl:row-start-1">{f.testo}</p>
+            <p className="font-orari font-medium whitespace-nowrap text-peperoncino xl:col-start-4">{f.ore}</p>
+          </li>
+        ))}
+      </ul>
+      {FUORI_MENU && (
+        <div className="flex items-center gap-5 self-end rounded-lg bg-tostatura p-6">
+          <svg className="w-20 shrink-0" viewBox="44 48 168 56" aria-hidden="true">
+            <Peperoncino />
+          </svg>
+          <div>
+            <p>Fuori menu</p>
+            <h3 className="mt-1 font-insegna text-lg leading-snug font-bold">{FUORI_MENU.nome}</h3>
+            <p className="mt-1">{FUORI_MENU.testo}</p>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
+function Mostre() {
+  return (
+    <section id="mostre" className={bordo}>
+      <div className="grid overflow-hidden rounded-lg bg-verde text-panna md:grid-cols-2">
+        <div className="self-center px-6 py-12 md:px-12 md:py-16 lg:px-16">
+          <h2 className={titolo}>{MOSTRA ? MOSTRA.titolo : 'La prossima mostra è in preparazione'}</h2>
+          {MOSTRA ? (
+            <p className="mt-5 text-lg leading-relaxed">
+              {MOSTRA.artista}
+              <br />
+              {MOSTRA.date}
+            </p>
+          ) : (
+            <p className="mt-5 max-w-[38ch] text-lg leading-relaxed text-pretty">Artista e date li annunciamo su Instagram.</p>
+          )}
+          <a className={`${link} mt-3 text-lg`} href={INSTAGRAM}>
+            Segui @{LOCALE.instagram}
+          </a>
+        </div>
+        {/* la cornice, sul motivo a foglie: con una mostra in corso ospita l'opera */}
+        <div className="relative grid place-items-center px-6 py-12 md:px-10 md:py-16">
+          <Foglie className="absolute inset-0" />
+          <div className="relative w-full max-w-md border-[14px] border-marrone bg-panna p-6 md:p-8">
+            {MOSTRA?.immagine ? (
+              <img className="block w-full" src={MOSTRA.immagine} alt={MOSTRA.alt} />
+            ) : (
+              <div className="grid aspect-[5/4] place-items-center bg-panna-2 p-4 text-center text-marrone">
+                <p className="max-w-[12ch] font-insegna text-xl leading-snug font-bold">Qui va la prossima opera</p>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Dove({ children }) {
+  return (
+    <footer id="dove" className="mt-20 bg-marrone text-panna md:mt-28">
+      <div className={`${bordo} flex flex-wrap items-center justify-between gap-x-16 gap-y-12 pt-16 pb-14 md:pt-20 md:pb-16`}>
+        <div className="max-w-full">
+          <h2 className="font-insegna text-[clamp(1.6rem,3.7vw,3.25rem)] leading-[1.15] font-extrabold tracking-[-0.03em] text-balance">
+            {LOCALE.indirizzo}
+            <br />
+            {LOCALE.citta}
+          </h2>
+          <dl className="mt-7 max-w-md text-lg">
+            {LOCALE.orari.map((o) => (
+              <div key={o.giorni} className="flex justify-between gap-6 py-1">
+                <dt>{o.giorni}</dt>
+                <dd className="font-orari whitespace-nowrap">{o.ore}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-4 flex flex-wrap gap-x-9 text-lg">
+            <a className={link} href={LOCALE.mappa}>
+              Apri in Google Maps
+            </a>
+            <a className={link} href={INSTAGRAM}>
+              Instagram
+            </a>
+          </div>
+        </div>
+        <Timbro className="size-[clamp(13rem,22vw,19rem)]" />
+      </div>
+      <div className={`${bordo} flex flex-wrap items-center justify-between gap-x-8 pb-6`}>
+        <p>artecaffè, già Caffè d&rsquo;arte</p>
+        {children}
+      </div>
+    </footer>
+  );
+}
+
+/** children: link di servizio in fondo alla pagina (es. area di gestione) */
+export default function Landing({ children }) {
+  return (
+    <div className="landing overflow-x-clip bg-panna font-testo text-marrone antialiased">
+      <Apertura />
+      <main>
+        <Bar />
+        <Mostre />
+      </main>
+      <Dove>{children}</Dove>
+    </div>
+  );
+}

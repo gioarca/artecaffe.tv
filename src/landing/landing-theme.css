@@ -1,0 +1,54 @@
+/*
+  Look del peperoncino: palette e caratteri della brand identity, con il nome artecaffè.
+  Per cambiare un tono basta toccare i valori qui sotto: pagina, marchio e disegno usano solo questi nomi.
+  L'area di gestione ha i suoi colori in admin-theme.css.
+*/
+@theme {
+  --color-panna: #f6ead7;
+  --color-marrone: #4a2a1a;
+  --color-verde: #2f6e3b;
+  --color-tostatura: #ee7b30;
+  --color-peperoncino: #c62b1d;
+
+  /* appoggi */
+  --color-panna-2: #e9dac2;
+  --color-kraft: #c9a57a;
+  --color-legno: #8e5a38;
+  --color-verde-2: #3f8a4a;
+
+  --font-insegna: 'Unbounded Variable', 'Unbounded', 'Arial Black', sans-serif;
+  --font-testo: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+  --font-orari: 'DM Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  .landing {
+    color-scheme: light;
+  }
+  .landing :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+}
+
+/* il vapore della tazzina, unico movimento della pagina */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.landing) {
+    scroll-behavior: smooth;
+  }
+  .landing .vapore {
+    animation: vapore 5s ease-in-out infinite;
+  }
+}
+@keyframes vapore {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(4px);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-4px);
+  }
+}
