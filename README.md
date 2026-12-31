@@ -23,6 +23,7 @@ npm run preview   # prova la versione compilata
 | `src/landing/content.js` | testi, orari, giornata al bar, fuori menu, mostra in corso (`MOSTRA`), foto di apertura (`FOTO`) |
 | `src/landing/landing-theme.css` | colori e caratteri |
 | `src/landing/Landing.jsx` | sezioni della pagina |
+| `src/landing/Footer.jsx` | dati legali e firma, con i valori presi da `AZIENDA` in `content.js` |
 | `src/landing/Scena.jsx` | disegno dell'interno, visibile finché `FOTO` è `null` |
 | `src/landing/Segni.jsx` | marchio, peperoncino, timbro, motivo a foglie, icone |
 | `public/` | marchio e favicon in SVG, `_headers` per Netlify |
@@ -46,5 +47,6 @@ Unbounded per nome e titoli, DM Sans per i testi, DM Mono per gli orari.
 ## Prima del lancio
 
 - [ ] Confermare con il locale le voci `DA CONFERMARE` in `content.js`: orari, chiusura domenicale, proposte del bar, fuori menu
+- [ ] Sostituire i dati fac-simile di `AZIENDA` in `content.js`
 - [ ] Togliere `public/_headers`, che chiede ai motori di ricerca di non indicizzare il sito
 - [ ] Aggiornare l'account Instagram quando viene rinominato

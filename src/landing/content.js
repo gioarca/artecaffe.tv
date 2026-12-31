@@ -54,3 +54,15 @@ export const FUORI_MENU = {
   nome: "Cioccolata al peperoncino",
   testo: "Cacao, latte e un pizzico di coraggio.",
 };
+
+// Dati legali del footer. FAC-SIMILE tranne la partita IVA: vanno sostituiti prima di andare online.
+export const AZIENDA = {
+  titolare: "Nome Cognome",
+  forma: "Ditta Individuale",
+  indirizzo: "Piazza Silvio Trentin 3 · 31100 Treviso (TV) · Italia",
+  partitaIva: "05655930260",
+  codiceFiscale: "XXXXXX00X00X000X",
+  sedeLegale: "Via Esempio, 1 - Treviso (TV) - 31100",
+  email: "nome@esempio.it",
+  motto: "Forte il caffè, leggera la giornata.",
+};

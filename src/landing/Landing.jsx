@@ -3,6 +3,7 @@ import "@fontsource-variable/dm-sans";
 import "@fontsource/dm-mono/400.css";
 import "@fontsource/dm-mono/500.css";
 import { FOTO, FUORI_MENU, GIORNATA, LOCALE, MOSTRA } from "./content.js";
+import Footer from "./Footer.jsx";
 import Scena from "./Scena.jsx";
 import { Foglie, Icona, Marchio, Peperoncino, Timbro } from "./Segni.jsx";
 
@@ -154,9 +155,9 @@ function Mostre() {
   );
 }
 
-function Dove({ children }) {
+function Dove() {
   return (
-    <footer id="dove" className="mt-20 bg-marrone text-panna md:mt-28">
+    <section id="dove" className="mt-20 bg-marrone text-panna md:mt-28">
       <div
         className={`${bordo} flex flex-wrap items-center justify-between gap-x-16 gap-y-12 pt-16 pb-14 md:pt-20 md:pb-16`}
       >
@@ -185,14 +186,7 @@ function Dove({ children }) {
         </div>
         <Timbro className="size-[clamp(13rem,22vw,19rem)]" />
       </div>
-      <div
-        className={`${bordo} flex flex-wrap items-center justify-between gap-x-8 pb-6`}
-      >
-        <p>artecaffè, già Caffè d&rsquo;arte</p>
-        {children}
-        <p>P.IVA: 05655930260</p>
-      </div>
-    </footer>
+    </section>
   );
 }
 
@@ -204,8 +198,9 @@ export default function Landing({ children }) {
       <main>
         <Bar />
         <Mostre />
+        <Dove />
       </main>
-      <Dove>{children}</Dove>
+      <Footer>{children}</Footer>
     </div>
   );
 }
