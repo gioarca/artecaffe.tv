@@ -2,9 +2,9 @@ export default {
   lingua: "it",
   nomeLingua: "Italiano",
   meta: {
-    titolo: "artecaffè, caffè e mostre a Treviso",
+    titolo: "artecaffè",
     descrizione:
-      "artecaffè, già Caffè d'arte: caffè e mostre in piazza Silvio Trentin 3 a Treviso.",
+      "artecaffè, colazioni e aperitivi in piazza Silvio Trentin 3 a Treviso",
   },
   sezioni: "Sezioni",
   lingue: "Lingue",

@@ -10,7 +10,7 @@ export default {
   meta: {
     titolo: "artecaffè, coffee and art in Treviso",
     descrizione:
-      "artecaffè, formerly Caffè d'arte: coffee and exhibitions in Piazza Silvio Trentin 3, Treviso, Italy.",
+      "artecaffè, breakfast and aperitif in Piazza Silvio Trentin 3, Treviso, Italy",
   },
   sezioni: "Sections",
   lingue: "Languages",

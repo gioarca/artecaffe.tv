@@ -10,7 +10,7 @@ export const LOCALE = {
   orari: { apre: "7:00", chiude: "20:00" },
   orarisabato: { apre: "7:00", chiude: "15:00" },
   // l'account attuale, finché non viene rinominato
-  instagram: "caffedarte_treviso",
+  instagram: "artecaffe.treviso",
 };
 
 // Foto del locale per l'apertura: { src: "/foto/sala.jpg", alt: { it: "…", en: "…", de: "…" } }. Finché è null si vede il disegno.

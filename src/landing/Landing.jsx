@@ -212,10 +212,20 @@ function Dove() {
             ))}
           </dl>
           <div className="mt-4 flex flex-wrap gap-x-9 text-lg">
-            <a className={link} href={LOCALE.mappa}>
+            <a
+              className={link}
+              href={LOCALE.mappa}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {t.dove.mappa}
             </a>
-            <a className={link} href={INSTAGRAM}>
+            <a
+              className={link}
+              href={INSTAGRAM}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Instagram
             </a>
           </div>
