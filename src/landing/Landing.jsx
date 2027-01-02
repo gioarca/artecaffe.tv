@@ -180,9 +180,9 @@ function Mostre() {
 function Dove() {
   const t = useTesti();
   const orari = [
+    [t.dove.feriali, t.dove.orario(LOCALE.orari.apre, LOCALE.orari.chiude)],
     [
-      t.dove.feriali,
-      t.dove.orario(LOCALE.orari.apre, LOCALE.orari.chiude),
+      t.dove.sabato,
       t.dove.orario(LOCALE.orarisabato.apre, LOCALE.orarisabato.chiude),
     ],
     [t.dove.domenica, t.dove.chiuso],

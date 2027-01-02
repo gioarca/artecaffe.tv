@@ -50,7 +50,8 @@ export default {
     cornice: "Hier hängt bald das nächste Werk",
   },
   dove: {
-    feriali: "Montag bis Samstag",
+    feriali: "Montag bis Freitag",
+    sabato: "Samstag",
     orario: (apre, chiude) => `${apre}–${chiude} Uhr`,
     domenica: "Sonntag",
     chiuso: "geschlossen",

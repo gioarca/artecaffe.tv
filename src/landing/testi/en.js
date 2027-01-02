@@ -54,7 +54,8 @@ export default {
     cornice: "The next artwork goes here",
   },
   dove: {
-    feriali: "Monday to Saturday",
+    feriali: "Monday to Friday",
+    sabato: "Saturday",
     orario: (apre, chiude) => `${ora(apre)}–${ora(chiude)}`,
     domenica: "Sunday",
     chiuso: "closed",

@@ -46,7 +46,6 @@ export default {
   },
   dove: {
     feriali: "Dal lunedì al venerdì",
-    orario: (apre, chiude) => `${apre}–${chiude}`,
     sabato: "Sabato",
     orario: (apre, chiude) => `${apre}–${chiude}`,
     domenica: "Domenica",
