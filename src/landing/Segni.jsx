@@ -49,9 +49,9 @@ export function Marchio({ className }) {
   );
 }
 
-export function Timbro({ className }) {
+export function Timbro({ className, descrizione }) {
   return (
-    <svg className={className} viewBox="0 0 200 200" role="img" aria-label="Timbro: artecaffè, caffè e peperoncino, Treviso">
+    <svg className={className} viewBox="0 0 200 200" role="img" aria-label={descrizione}>
       <path id="giro-timbro" d="M16,100 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0" fill="none" />
       <circle cx="100" cy="100" r="98" fill="var(--color-panna)" />
       <text fontFamily="var(--font-orari)" fontWeight="500" fontSize="12.5" fill="var(--color-marrone)">

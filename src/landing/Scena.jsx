@@ -174,14 +174,14 @@ function Banco() {
   );
 }
 
-export default function Scena({ className }) {
+export default function Scena({ className, descrizione }) {
   return (
     <svg
       className={className}
       viewBox="0 0 1600 780"
       preserveAspectRatio="xMidYMid slice"
       role="img"
-      aria-label="L'interno di un caffè: quadri alla parete, due tavolini con le tazzine, il banco con la macchina del caffè e una finestra sui portici"
+      aria-label={descrizione}
     >
       <radialGradient id="luce">
         <stop offset="0" stopColor={P} stopOpacity="0.95" />
