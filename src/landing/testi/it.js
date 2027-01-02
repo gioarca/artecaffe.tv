@@ -45,7 +45,9 @@ export default {
     cornice: "Qui va la prossima opera",
   },
   dove: {
-    feriali: "Dal lunedì al sabato",
+    feriali: "Dal lunedì al venerdì",
+    orario: (apre, chiude) => `${apre}–${chiude}`,
+    sabato: "Sabato",
     orario: (apre, chiude) => `${apre}–${chiude}`,
     domenica: "Domenica",
     chiuso: "chiuso",

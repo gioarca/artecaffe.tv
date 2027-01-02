@@ -4,11 +4,11 @@
 export const LOCALE = {
   indirizzo: "Piazza Silvio Trentin 3",
   citta: "Treviso",
-  mappa:
-    "https://www.google.com/maps/search/?api=1&query=Piazza+Silvio+Trentin+3+Treviso",
+  mappa: "https://maps.app.goo.gl/h3YPGVFFKpwupzyu6",
   // DA CONFERMARE: orari presi da Restaurant Guru, domenica dedotta
   // ogni lingua li scrive a modo suo: 19:30, 7:30 pm
-  orari: { apre: "7:00", chiude: "19:30" },
+  orari: { apre: "7:00", chiude: "20:00" },
+  orarisabato: { apre: "7:00", chiude: "15:00" },
   // l'account attuale, finché non viene rinominato
   instagram: "caffedarte_treviso",
 };
@@ -43,6 +43,6 @@ export const AZIENDA = {
   indirizzo: "Piazza Silvio Trentin 3 · 31100 Treviso (TV) · Italia",
   partitaIva: "05655930260",
   codiceFiscale: "",
-  sedeLegale: "Via Esempio, 1 - Treviso (TV) - 31100",
+  sedeLegale: "Piazza Silvio Trentin 3 - 31100 Treviso (TV), Italia",
   email: "artecaffe.tv@gmail.com",
 };
