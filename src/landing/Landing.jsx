@@ -86,7 +86,12 @@ function Bar() {
       id="bar"
       className={`${bordo} grid grid-cols-1 gap-x-16 gap-y-8 py-20 md:py-28 lg:grid-cols-[1fr_1.7fr] lg:grid-rows-[auto_1fr]`}
     >
-      <h2 className={titolo}>{t.giornata.titolo}</h2>
+      <div>
+        <h2 className={titolo}>{t.giornata.titolo}</h2>
+        <p className="mt-3 text-lg">
+          {t.giornata.sabato(t.ora(LOCALE.orarisabato.chiude))}
+        </p>
+      </div>
       <ul className="border-t border-kraft lg:col-start-2 lg:row-span-2 lg:row-start-1">
         {GIORNATA.map((f) => (
           <li

@@ -19,6 +19,7 @@ export default {
   dalle: (h) => `dalle ${h}`,
   giornata: {
     titolo: "La giornata al bar",
+    sabato: (ora) => `Il sabato fino alle ${ora}.`,
     colazione: { nome: "Colazione", testo: "Caffè, cappuccino e brioche." },
     pranzo: {
       nome: "Pranzo",

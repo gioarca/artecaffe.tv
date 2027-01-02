@@ -19,6 +19,7 @@ export default {
   dalle: (h) => `ab ${h} Uhr`,
   giornata: {
     titolo: "Ein Tag in der Bar",
+    sabato: (ora) => `Samstags bis ${ora} Uhr.`,
     colazione: {
       nome: "Frühstück",
       testo: "Kaffee, Cappuccino und Croissants.",
