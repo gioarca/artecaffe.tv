@@ -11,7 +11,7 @@ export default {
   menu: { bar: "Die Bar", mostre: "Ausstellungen", dove: "Anfahrt" },
   scena:
     "Das Innere eines Cafés: Bilder an der Wand, zwei kleine Tische mit Kaffeetassen, die Theke mit der Espressomaschine und ein Fenster zu den Arkaden",
-  timbro: "Stempel: artecaffè, Kaffee und Chili, Treviso",
+  timbro: "Stempel: artecaffè, Frühstück und Aperitif, Treviso",
   motto: "Starker Kaffee, leichte Tage.",
   intro:
     "Früher hießen wir Caffè d’arte. Der Name ist neu, der Platz ist derselbe: Man kommt auf einen Kaffee herein und bleibt wegen der Bilder.",

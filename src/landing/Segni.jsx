@@ -30,17 +30,24 @@ function Rametto() {
           {venatura}
         </g>
         <path d={FOGLIA} transform="translate(124,58) rotate(-80) scale(0.55)" />
+        <g transform="translate(101,91) rotate(-4) scale(1.15)">
+          <path d={FOGLIA} />
+          {venatura}
+        </g>
+        <g transform="translate(83,125) rotate(24) scale(1.3)">
+          <path d={FOGLIA} />
+          {venatura}
+        </g>
       </g>
       <g transform="translate(66,100) rotate(-30)">
         <ellipse rx="13" ry="18" fill="var(--color-marrone)" />
         <path d="M0,-14 C-5,-6 5,6 0,14" fill="none" stroke="var(--color-panna)" strokeWidth="3" strokeLinecap="round" />
       </g>
-      <Peperoncino transform="translate(83,125) rotate(55) scale(0.32) translate(-58,-66)" />
     </>
   );
 }
 
-/** Il marchio: un rametto di caffè che porta un chicco e un peperoncino, nel cerchio della tostatura */
+/** Il marchio: un rametto di caffè con le foglie e un chicco, nel cerchio della tostatura */
 export function Marchio({ className }) {
   return (
     <svg className={className} viewBox="0 0 200 200" aria-hidden="true">
@@ -56,7 +63,7 @@ export function Timbro({ className, descrizione }) {
       <circle cx="100" cy="100" r="98" fill="var(--color-panna)" />
       <text fontFamily="var(--font-orari)" fontWeight="500" fontSize="12.5" fill="var(--color-marrone)">
         <textPath href="#giro-timbro" textLength="515">
-          ARTECAFFÈ · CAFFÈ E PEPERONCINO · TREVISO ·
+          ARTECAFFÈ · COLAZIONI E APERITIVI · TREVISO ·
         </textPath>
       </text>
       <svg x="33" y="33" width="134" height="134" viewBox="0 0 200 200">

@@ -17,7 +17,7 @@ export default {
   menu: { bar: "The bar", mostre: "Exhibitions", dove: "Find us" },
   scena:
     "Inside a café: paintings on the wall, two small tables with coffee cups, the counter with its espresso machine and a window onto the arcades",
-  timbro: "Stamp: artecaffè, coffee and chilli, Treviso",
+  timbro: "Stamp: artecaffè, breakfast and aperitifs, Treviso",
   motto: "Strong coffee, lighter days.",
   intro:
     "We used to be called Caffè d’arte. The name is new, the square is the same: you come in for a coffee and stay for the paintings.",

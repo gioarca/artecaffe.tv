@@ -11,7 +11,7 @@ export default {
   menu: { bar: "Il bar", mostre: "Le mostre", dove: "Dove siamo" },
   scena:
     "L'interno di un caffè: quadri alla parete, due tavolini con le tazzine, il banco con la macchina del caffè e una finestra sui portici",
-  timbro: "Timbro: artecaffè, caffè e peperoncino, Treviso",
+  timbro: "Timbro: artecaffè, colazioni e aperitivi, Treviso",
   motto: "Forte il caffè, leggera la giornata.",
   intro:
     "Prima ci chiamavamo Caffè d’arte. Il nome è nuovo, la piazza è la stessa: si entra per un caffè e si resta a guardare i quadri.",
